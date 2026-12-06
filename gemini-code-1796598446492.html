@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kwa-Kina Mobile Technical | Post-Construction &amp; Kitchen Degreasing</title>
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --surface: #ffffff;
+      --ink: #13202a;
+      --muted: #526372;
+      --tech: #0f5c4c;
+      --tech-dark: #0a4236;
+      --border: #d8e0e7;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+
+    .topbar {
+      background: var(--ink);
+      color: #eef3f7;
+      padding: 0.65rem 1.25rem;
+      font-size: 0.875rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .hero {
+      max-width: 960px;
+      margin: 2rem auto 1rem;
+      padding: 0 1.25rem;
+    }
+
+    .eyebrow {
+      margin: 0 0 0.25rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--tech);
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.6rem, 3.2vw, 2.35rem);
+      line-height: 1.15;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      max-width: 68ch;
+    }
+
+    .layout {
+      max-width: 960px;
+      margin: 1.5rem auto 3rem;
+      padding: 0 1.25rem;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 1.5rem;
+      align-items: start;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .tab-btn {
+      padding: 0.7rem 0.9rem;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      background: var(--tech);
+      border-color: var(--tech);
+      color: #ffffff;
+    }
+
+    .panel {
+      display: none;
+    }
+
+    .panel.active {
+      display: block;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+      font-size: 0.95rem;
+    }
+
+    select,
+    input[type="text"] {
+      width: 100%;
+      padding: 0.65rem 0.75rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+      background: #ffffff;
+      color: var(--ink);
+      margin-bottom: 1rem;
+    }
+
+    fieldset {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.85rem 1rem;
+      margin: 0 0 1rem;
+    }
+
+    legend {
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0 0.35rem;
+    }
+
+    .check-row {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-weight: 400;
+      margin-bottom: 0.5rem;
+      cursor: pointer;
+    }
+
+    .check-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .total-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 1rem 0;
+      margin: 1rem 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .total-row strong {
+      font-size: 1.5rem;
+      color: var(--tech-dark);
+    }
+
+    .hint {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .btn-wa {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      color: #ffffff;
+      background: var(--tech);
+      padding: 0.85rem 1rem;
+      border-radius: 8px;
+      font-weight: 700;
+    }
+
+    .btn-wa:hover {
+      background: var(--tech-dark);
+    }
+
+    @media (max-width: 780px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <span>Kwa-Kina Mobile Technical • 100% On-Site Dispatch</span>
+    <span>eTIMS Ready • Single-File HTML</span>
+  </div>
+
+  <header class="hero">
+    <p class="eyebrow">100% Mobile Technical Crew</p>
+    <h1>Post-Construction Cleanup &amp; Kitchen Thermal Degreasing</h1>
+    <p class="subtitle">
+      Self-contained mobile teams bringing extraction, high-temperature steam degreasing, and deep surface restoration directly to your site.
+    </p>
+  </header>
+
+  <main class="layout">
+    <section class="card">
+      <div class="tabs" role="tablist">
+        <button type="button" class="tab-btn active" data-service="post-construction">
+          Post-Construction Cleaning
+        </button>
+        <button type="button" class="tab-btn" data-service="kitchen-degreasing">
+          Kitchen Deep Cleaning &amp; Degreasing
+        </button>
+      </div>
+
+      <div id="post-construction-panel" class="panel active">
+        <label for="property-tier">Property Size / Tier</label>
+        <select id="property-tier">
+          <option value="5500" data-label="Bedsitter / Studio / 1BR (From)">Bedsitter / Studio / 1BR — From KES 5,500</option>
+          <option value="8500" data-label="2-Bedroom Apartment (From)">2-Bedroom Apartment — From KES 8,500</option>
+          <option value="12500" data-label="3-Bedroom Apartment (From)">3-Bedroom Apartment — From KES 12,500</option>
+          <option value="18000" data-label="4BR+ / Maisonette / Commercial Shell (From)">4BR+ / Maisonette / Commercial Shell — From KES 18,000</option>
+        </select>
+      </div>
+
+      <div id="kitchen-degreasing-panel" class="panel">
+        <label for="kitchen-tier">Kitchen Scope</label>
+        <select id="kitchen-tier">
+          <option value="4000" data-label="Standard Residential Kitchen Base">Standard Residential Kitchen Base — KES 4,000</option>
+          <option value="12000" data-label="Commercial / Restaurant Kitchen (From)">Commercial / Restaurant Kitchen — From KES 12,000</option>
+        </select>
+
+        <fieldset>
+          <legend>Thermal Degreasing Add-Ons</legend>
+          <label class="check-row">
+            <input type="checkbox" class="kitchen-addon" value="1500" data-label="Cooker/Oven &amp; Hood Extractor" />
+            <span>Cooker / Oven &amp; Hood Extractor (+KES 1,500)</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" class="kitchen-addon" value="1000" data-label="Refrigerator Sanitization" />
+            <span>Refrigerator Sanitization (+KES 1,000)</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" class="kitchen-addon" value="1000" data-label="Empty Cabinet Interiors &amp; Shelving" />
+            <span>Empty Cabinet Interiors &amp; Shelving (+KES 1,000)</span>
+          </label>
+        </fieldset>
+      </div>
+
+      <label for="dispatch-radius">Mobile Dispatch Radius</label>
+      <select id="dispatch-radius">
+        <option value="0" data-label="Standard Mobile Radius (Included)">Standard Mobile Radius — Included</option>
+        <option value="750" data-label="Extended Mobile Radius (+KES 750)">Extended Mobile Radius — +KES 750</option>
+      </select>
+
+      <label for="site-location">Site Address / Building / Pin</label>
+      <input type="text" id="site-location" placeholder="Enter site location or pin details" />
+
+      <label class="check-row">
+        <input type="checkbox" id="need-etims" />
+        <span>Include KRA eTIMS Tax Invoice</span>
+      </label>
+    </section>
+
+    <aside class="card">
+      <h2>Estimated Mobile Quote</h2>
+      <p id="selected-summary" class="hint"></p>
+      <div class="total-row">
+        <span>Estimated Total</span>
+        <strong id="total-amount">KES 5,500</strong>
+      </div>
+      <p class="hint">
+        Final price is confirmed via photo/video check or on-site walkthrough depending on construction dust, paint, or grease buildup.
+      </p>
+      <a id="whatsapp-btn" class="btn-wa" href="#" target="_blank" rel="noopener noreferrer">
+        Book / Request Quote on WhatsApp
+      </a>
+    </aside>
+  </main>
+
+  <script>
+    const WHATSAPP_NUMBER = "254700000000"; // Replace with Kwa-Kina WhatsApp Business number
+
+    const tabButtons = document.querySelectorAll(".tab-btn");
+    const postPanel = document.getElementById("post-construction-panel");
+    const kitchenPanel = document.getElementById("kitchen-degreasing-panel");
+    const propertyTier = document.getElementById("property-tier");
+    const kitchenTier = document.getElementById("kitchen-tier");
+    const kitchenAddons = document.querySelectorAll(".kitchen-addon");
+    const dispatchRadius = document.getElementById("dispatch-radius");
+    const siteLocation = document.getElementById("site-location");
+    const needEtims = document.getElementById("need-etims");
+    const selectedSummary = document.getElementById("selected-summary");
+    const totalAmount = document.getElementById("total-amount");
+    const whatsappBtn = document.getElementById("whatsapp-btn");
+
+    let activeService = "post-construction";
+
+    function formatKes(value) {
+      return `KES ${Number(value).toLocaleString("en-KE")}`;
+    }
+
+    function updateQuote() {
+      const radiusFee = Number(dispatchRadius.value);
+      const radiusLabel = dispatchRadius.selectedOptions[0].dataset.label;
+      const locationText = siteLocation.value.trim() || "To be shared on WhatsApp";
+      const etimsText = needEtims.checked ? "Yes (eTIMS Invoice Needed)" : "No";
+
+      let serviceTotal = 0;
+      const breakdownLines = [];
+
+      if (activeService === "post-construction") {
+        const opt = propertyTier.selectedOptions[0];
+        serviceTotal = Number(opt.value);
+        breakdownLines.push("Service: Post-Construction Mobile Cleaning");
+        breakdownLines.push(`Tier: ${opt.dataset.label} (${formatKes(serviceTotal)})`);
+      } else {
+        const baseOpt = kitchenTier.selectedOptions[0];
+        const basePrice = Number(baseOpt.value);
+        const chosenAddons = Array.from(kitchenAddons).filter((cb) => cb.checked);
+        const addonsTotal = chosenAddons.reduce((sum, cb) => sum + Number(cb.value), 0);
+
+        serviceTotal = basePrice + addonsTotal;
+        breakdownLines.push("Service: Kitchen Deep Cleaning & Thermal Degreasing");
+        breakdownLines.push(`Base: ${baseOpt.dataset.label} (${formatKes(basePrice)})`);
+
+        if (chosenAddons.length > 0) {
+          const addonNames = chosenAddons.map((cb) => cb.dataset.label).join(", ");
+          breakdownLines.push(`Add-Ons: ${addonNames} (+${formatKes(addonsTotal)})`);
+        }
+      }
+
+      const grandTotal = serviceTotal + radiusFee;
+      selectedSummary.textContent = breakdownLines.join(" • ");
+      totalAmount.textContent = formatKes(grandTotal);
+
+      const message = [
+        "Hello Kwa-Kina Mobile Technical, I'd like to book/request a quote:",
+        ...breakdownLines,
+        `Dispatch: ${radiusLabel} (+${formatKes(radiusFee)})`,
+        `Estimated Total: ${formatKes(
